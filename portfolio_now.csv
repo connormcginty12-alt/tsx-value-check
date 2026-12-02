@@ -1,11 +1,11 @@
 ticker,company,since,entry_price,close,return_pct,value,weight_pct,rank_today,status
-FM,First Quantum Minerals Ltd.,2026-10-26,34.26,27.54,-19.61,,,1,Hold
-TECK-B,Teck Resources Limited,2026-11-30,78.32,78.32,0.0,,,5,Hold
-TD,Toronto-Dominion Bank,2026-11-30,165.7,165.7,0.0,,,2,Hold
-BNS,Bank of Nova Scotia,2026-11-23,122.73,120.89,-1.5,,,3,Hold
-CM,Canadian Imperial Bank of Commerce,2026-11-30,148.9,148.9,0.0,,,4,Hold
-CLS,Celestica Inc.,2026-10-19,424.15,315.61,-25.59,,,10,Hold
-BMO,Bank of Montreal,2026-11-30,227.09,227.09,0.0,,,6,Hold
-RY,Royal Bank of Canada,2026-11-30,268.74,268.74,0.0,,,7,Hold
-NA,National Bank of Canada,2026-11-30,201.46,201.46,0.0,,,8,Hold
-FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,2745.09,1.45,,,9,Hold
+FM,First Quantum Minerals Ltd.,2026-10-26,34.26,28.2,-17.69,,,4,Hold
+TECK-B,Teck Resources Limited,2026-11-30,78.32,80.32,2.55,,,3,Hold
+TD,Toronto-Dominion Bank,2026-11-30,165.7,164.57,-0.68,,,2,Hold
+BNS,Bank of Nova Scotia,2026-11-23,122.73,120.2,-2.06,,,16,Would sell
+CM,Canadian Imperial Bank of Commerce,2026-11-30,148.9,147.4,-1.01,,,1,Hold
+CLS,Celestica Inc.,2026-10-19,424.15,329.05,-22.42,,,10,Hold
+BMO,Bank of Montreal,2026-11-30,227.09,222.86,-1.86,,,18,Would sell
+RY,Royal Bank of Canada,2026-11-30,268.74,264.72,-1.5,,,5,Hold
+NA,National Bank of Canada,2026-11-30,201.46,197.51,-1.96,,,6,Hold
+FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,2766.77,2.25,,,7,Hold

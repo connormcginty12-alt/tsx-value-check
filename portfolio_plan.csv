@@ -1,13 +1,16 @@
 action,ticker,company,rank_today,score,rating
-Buy,CNQ,Canadian Natural Resources Limited,8,0.442,Underpriced
-Buy,SU,Suncor Energy Inc.,9,0.427,Underpriced
-Sell,BNS,Bank of Nova Scotia,16,0.224,Fairly priced
-Sell,BMO,Bank of Montreal,18,0.149,Fairly priced
-Hold,CM,Canadian Imperial Bank of Commerce,1,0.876,Underpriced
-Hold,TD,Toronto-Dominion Bank,2,0.874,Underpriced
-Hold,TECK-B,Teck Resources Limited,3,0.869,Underpriced
-Hold,FM,First Quantum Minerals Ltd.,4,0.812,Underpriced
-Hold,RY,Royal Bank of Canada,5,0.772,Underpriced
-Hold,NA,National Bank of Canada,6,0.738,Underpriced
-Hold,FFH,Fairfax Financial Holdings Limited,7,0.453,Underpriced
-Hold,CLS,Celestica Inc.,10,0.334,Underpriced
+Buy,DOL,Dollarama Inc.,6,0.489,Underpriced
+Buy,CNQ,Canadian Natural Resources Limited,7,0.484,Underpriced
+Buy,SU,Suncor Energy Inc.,8,0.461,Underpriced
+Buy,WCN,Waste Connections Inc.,9,0.366,Underpriced
+Buy,CNR,Canadian National Railway Company,10,0.314,Underpriced
+Sell,TD,Toronto-Dominion Bank,14,0.253,Fairly priced
+Sell,CM,Canadian Imperial Bank of Commerce,15,0.252,Fairly priced
+Sell,BNS,Bank of Nova Scotia,16,0.235,Fairly priced
+Sell,RY,Royal Bank of Canada,19,0.146,Fairly priced
+Sell,BMO,Bank of Montreal,26,0.042,Fairly priced
+Hold,FM,First Quantum Minerals Ltd.,1,0.904,Underpriced
+Hold,TECK-B,Teck Resources Limited,2,0.86,Underpriced
+Hold,NA,National Bank of Canada,3,0.719,Underpriced
+Hold,CLS,Celestica Inc.,4,0.63,Underpriced
+Hold,FFH,Fairfax Financial Holdings Limited,5,0.514,Underpriced

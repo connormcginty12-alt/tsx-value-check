@@ -1,16 +1,17 @@
 action,ticker,company,rank_today,score,rating
-Buy,DOL,Dollarama Inc.,6,0.489,Underpriced
-Buy,CNQ,Canadian Natural Resources Limited,7,0.484,Underpriced
-Buy,SU,Suncor Energy Inc.,8,0.461,Underpriced
-Buy,WCN,Waste Connections Inc.,9,0.366,Underpriced
-Buy,CNR,Canadian National Railway Company,10,0.314,Underpriced
-Sell,TD,Toronto-Dominion Bank,14,0.253,Fairly priced
-Sell,CM,Canadian Imperial Bank of Commerce,15,0.252,Fairly priced
-Sell,BNS,Bank of Nova Scotia,16,0.235,Fairly priced
-Sell,RY,Royal Bank of Canada,19,0.146,Fairly priced
-Sell,BMO,Bank of Montreal,26,0.042,Fairly priced
-Hold,FM,First Quantum Minerals Ltd.,1,0.904,Underpriced
-Hold,TECK-B,Teck Resources Limited,2,0.86,Underpriced
-Hold,NA,National Bank of Canada,3,0.719,Underpriced
-Hold,CLS,Celestica Inc.,4,0.63,Underpriced
-Hold,FFH,Fairfax Financial Holdings Limited,5,0.514,Underpriced
+Buy,DOL,Dollarama Inc.,4,0.565,Underpriced
+Buy,WCN,Waste Connections Inc.,5,0.49,Underpriced
+Buy,IFC,Intact Financial Corporation,6,0.318,Underpriced
+Buy,CNR,Canadian National Railway Company,8,0.305,Underpriced
+Buy,SU,Suncor Energy Inc.,9,0.303,Underpriced
+Buy,CTC-A,Canadian Tire Corporation Limited,10,0.264,Underpriced
+Sell,CLS,Celestica Inc.,11,0.239,Underpriced
+Sell,BNS,Bank of Nova Scotia,14,0.159,Fairly priced
+Sell,BMO,Bank of Montreal,16,0.152,Fairly priced
+Sell,CM,Canadian Imperial Bank of Commerce,17,0.141,Fairly priced
+Sell,RY,Royal Bank of Canada,18,0.131,Fairly priced
+Sell,NA,National Bank of Canada,20,0.113,Fairly priced
+Hold,FM,First Quantum Minerals Ltd.,1,0.992,Underpriced
+Hold,TECK-B,Teck Resources Limited,2,0.926,Underpriced
+Hold,FFH,Fairfax Financial Holdings Limited,3,0.826,Underpriced
+Hold,TD,Toronto-Dominion Bank,7,0.31,Underpriced

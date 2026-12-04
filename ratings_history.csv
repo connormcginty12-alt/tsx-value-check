@@ -3760,3 +3760,104 @@ as_of,ticker,score,rating,close,forecast_1w
 2026-12-02,GIL,-0.96,Overpriced,49.91,49.78
 2026-12-02,TFII,-1.01,Overpriced,139.53,139.15
 2026-12-02,T,-1.04,Overpriced,14.79,14.72
+2026-12-03,QBR-B,1.05,Underpriced,59.44,59.72
+2026-12-03,ATZ,0.91,Underpriced,156.47,157.45
+2026-12-03,FM,0.86,Underpriced,27.85,28.07
+2026-12-03,TECK-B,0.85,Underpriced,81.81,82.41
+2026-12-03,FFH,0.81,Underpriced,2767.83,2779.69
+2026-12-03,EMP-A,0.66,Underpriced,47.47,47.61
+2026-12-03,DOL,0.57,Underpriced,222.34,223.08
+2026-12-03,ALA,0.5,Underpriced,56.98,57.09
+2026-12-03,HBM,0.45,Underpriced,28.32,28.51
+2026-12-03,WCN,0.45,Underpriced,254.11,254.66
+2026-12-03,LUN,0.43,Underpriced,26.43,26.59
+2026-12-03,DSG,0.4,Underpriced,125.95,126.23
+2026-12-03,CGG,0.37,Underpriced,27.74,27.89
+2026-12-03,CNR,0.31,Underpriced,183.72,184.13
+2026-12-03,GMIN,0.31,Underpriced,48.31,48.61
+2026-12-03,CTC-A,0.3,Underpriced,225.55,225.99
+2026-12-03,IFC,0.29,Underpriced,276.37,276.82
+2026-12-03,SU,0.28,Underpriced,96.81,96.91
+2026-12-03,TD,0.23,Underpriced,160.49,160.85
+2026-12-03,CLS,0.23,Underpriced,328.63,330.11
+2026-12-03,IGM,0.22,Fairly priced,87.37,87.59
+2026-12-03,BTO,0.21,Fairly priced,7.14,7.18
+2026-12-03,CNQ,0.21,Fairly priced,67.19,67.24
+2026-12-03,TIH,0.2,Fairly priced,197.42,197.84
+2026-12-03,MG,0.2,Fairly priced,92.11,92.36
+2026-12-03,CCL-B,0.18,Fairly priced,103.86,104.01
+2026-12-03,CS,0.17,Fairly priced,9.24,9.29
+2026-12-03,CP,0.15,Fairly priced,136.86,137.07
+2026-12-03,AG,0.11,Fairly priced,17.97,18.08
+2026-12-03,BMO,0.1,Fairly priced,230.29,230.73
+2026-12-03,DPM,0.1,Fairly priced,48.94,49.16
+2026-12-03,GWO,0.09,Fairly priced,93.55,93.64
+2026-12-03,BNS,0.08,Fairly priced,119.93,120.12
+2026-12-03,CM,0.08,Fairly priced,155.43,155.71
+2026-12-03,DSV,0.08,Fairly priced,10.53,10.59
+2026-12-03,RY,0.06,Fairly priced,267.53,267.9
+2026-12-03,TRI,0.06,Fairly priced,153.34,153.42
+2026-12-03,ATD,0.06,Fairly priced,83.3,83.37
+2026-12-03,FNV,0.06,Fairly priced,374.67,375.88
+2026-12-03,SSRM,0.05,Fairly priced,35.67,35.86
+2026-12-03,X,0.05,Fairly priced,62.96,63.01
+2026-12-03,IMG,0.05,Fairly priced,25.73,25.86
+2026-12-03,IMO,0.04,Fairly priced,177.14,177.22
+2026-12-03,NA,0.04,Fairly priced,202.07,202.37
+2026-12-03,SAP,0.03,Fairly priced,44.63,44.64
+2026-12-03,FTS,0.03,Fairly priced,84.96,84.96
+2026-12-03,GFL,0.02,Fairly priced,60.48,60.52
+2026-12-03,CVE,0.02,Fairly priced,40.6,40.6
+2026-12-03,MFC,0.02,Fairly priced,60.57,60.64
+2026-12-03,OTEX,0.0,Fairly priced,32.62,32.65
+2026-12-03,SLF,0.0,Fairly priced,100.79,100.86
+2026-12-03,IAG,-0.0,Fairly priced,216.0,216.16
+2026-12-03,BBD-B,-0.0,Fairly priced,343.19,344.07
+2026-12-03,PPL,-0.01,Fairly priced,73.73,73.73
+2026-12-03,ABX,-0.02,Fairly priced,52.91,53.11
+2026-12-03,WPM,-0.02,Fairly priced,195.24,196.06
+2026-12-03,NTR,-0.02,Fairly priced,98.83,98.86
+2026-12-03,L,-0.03,Fairly priced,70.99,70.98
+2026-12-03,CAE,-0.04,Fairly priced,41.22,41.26
+2026-12-03,POW,-0.05,Fairly priced,96.22,96.28
+2026-12-03,BCE,-0.06,Fairly priced,30.01,30.0
+2026-12-03,WN,-0.06,Fairly priced,117.06,117.05
+2026-12-03,CU,-0.06,Fairly priced,54.56,54.53
+2026-12-03,FTT,-0.08,Fairly priced,92.29,92.45
+2026-12-03,CSU,-0.08,Fairly priced,3180.35,3181.01
+2026-12-03,AEM,-0.09,Fairly priced,255.44,256.35
+2026-12-03,PAAS,-0.09,Fairly priced,50.77,50.97
+2026-12-03,ATRL,-0.11,Fairly priced,92.67,92.8
+2026-12-03,SHOP,-0.13,Fairly priced,201.0,201.49
+2026-12-03,EQX,-0.14,Fairly priced,14.15,14.21
+2026-12-03,RBA,-0.15,Fairly priced,136.37,136.41
+2026-12-03,TRP,-0.15,Fairly priced,95.21,95.17
+2026-12-03,FSV,-0.15,Fairly priced,230.16,230.29
+2026-12-03,KEY,-0.16,Fairly priced,55.96,55.92
+2026-12-03,MRU,-0.17,Fairly priced,94.72,94.65
+2026-12-03,ELD,-0.19,Fairly priced,44.6,44.75
+2026-12-03,H,-0.22,Fairly priced,57.85,57.79
+2026-12-03,EMA,-0.23,Fairly priced,74.24,74.15
+2026-12-03,GIB-A,-0.25,Fairly priced,120.44,120.35
+2026-12-03,CHP-UN,-0.27,Fairly priced,16.03,16.02
+2026-12-03,LUG,-0.28,Overpriced,100.35,100.63
+2026-12-03,SOBO,-0.28,Overpriced,50.21,50.15
+2026-12-03,STN,-0.3,Overpriced,129.68,129.64
+2026-12-03,WCP,-0.31,Overpriced,16.81,16.79
+2026-12-03,QSR,-0.31,Overpriced,113.86,113.75
+2026-12-03,RCI-B,-0.32,Overpriced,50.19,50.12
+2026-12-03,K,-0.35,Overpriced,28.6,28.67
+2026-12-03,TOI,-0.4,Overpriced,92.51,92.34
+2026-12-03,ENB,-0.44,Overpriced,69.16,69.04
+2026-12-03,BAM,-0.5,Overpriced,79.06,79.01
+2026-12-03,AGI,-0.54,Overpriced,41.68,41.75
+2026-12-03,CCO,-0.6,Overpriced,97.19,97.27
+2026-12-03,BN,-0.6,Overpriced,62.99,62.93
+2026-12-03,HUT,-0.66,Overpriced,91.66,91.82
+2026-12-03,IVN,-0.66,Overpriced,6.52,6.52
+2026-12-03,WSP,-0.68,Overpriced,206.09,205.76
+2026-12-03,CPX,-0.77,Overpriced,82.56,82.37
+2026-12-03,GIL,-0.84,Overpriced,50.12,50.03
+2026-12-03,T,-0.92,Overpriced,14.28,14.22
+2026-12-03,TOU,-0.97,Overpriced,64.31,64.0
+2026-12-03,TFII,-1.03,Overpriced,143.58,143.18

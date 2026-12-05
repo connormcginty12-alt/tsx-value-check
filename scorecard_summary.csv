@@ -1,3 +1,3 @@
 source,rating_dates,first,last,avg_rank_corr,weeks_corr_positive_pct,avg_weekly_gap_pct,weeks_gap_positive_pct,avg_forecast_error_pct,avg_no_change_error_pct
-live,32,2026-10-13,2026-11-25,-0.079,28.571,-1.485,28.571,4.635,4.592
-backfill,195,2026-01-02,2026-10-09,0.037,61.538,0.567,66.667,4.069,4.071
+live,33,2026-10-13,2026-11-26,-0.074,28.571,-1.4,28.571,4.654,4.615
+backfill,195,2026-01-02,2026-10-09,0.038,64.103,0.605,69.231,4.069,4.071

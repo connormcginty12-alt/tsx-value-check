@@ -1,17 +1,13 @@
 action,ticker,company,rank_today,score,rating
-Buy,DOL,Dollarama Inc.,4,0.576,Underpriced
-Buy,WCN,Waste Connections Inc.,5,0.561,Underpriced
-Buy,IFC,Intact Financial Corporation,6,0.408,Underpriced
-Buy,CNQ,Canadian Natural Resources Limited,7,0.299,Underpriced
-Buy,CNR,Canadian National Railway Company,8,0.295,Underpriced
-Buy,CTC-A,Canadian Tire Corporation Limited,10,0.22,Underpriced
-Sell,BMO,Bank of Montreal,13,0.191,Fairly priced
-Sell,CLS,Celestica Inc.,15,0.183,Fairly priced
-Sell,BNS,Bank of Nova Scotia,21,0.122,Fairly priced
-Sell,RY,Royal Bank of Canada,23,0.108,Fairly priced
-Sell,TD,Toronto-Dominion Bank,26,0.072,Fairly priced
-Sell,NA,National Bank of Canada,32,0.026,Fairly priced
-Hold,FM,First Quantum Minerals Ltd.,1,1.071,Underpriced
-Hold,FFH,Fairfax Financial Holdings Limited,2,0.854,Underpriced
-Hold,TECK-B,Teck Resources Limited,3,0.835,Underpriced
-Hold,CM,Canadian Imperial Bank of Commerce,9,0.245,Fairly priced
+Buy,CLS,Celestica Inc.,5,0.447,Underpriced
+Buy,CSU,Constellation Software Inc.,9,0.239,Fairly priced
+Sell,CM,Canadian Imperial Bank of Commerce,12,0.208,Fairly priced
+Sell,SU,Suncor Energy Inc.,14,0.19,Fairly priced
+Hold,FM,First Quantum Minerals Ltd.,1,1.079,Underpriced
+Hold,FFH,Fairfax Financial Holdings Limited,2,0.8,Underpriced
+Hold,WCN,Waste Connections Inc.,3,0.515,Underpriced
+Hold,DOL,Dollarama Inc.,4,0.487,Underpriced
+Hold,CNR,Canadian National Railway Company,6,0.299,Underpriced
+Hold,IFC,Intact Financial Corporation,7,0.281,Underpriced
+Hold,CNQ,Canadian Natural Resources Limited,8,0.254,Fairly priced
+Hold,CTC-A,Canadian Tire Corporation Limited,10,0.236,Underpriced

@@ -1,100 +1,99 @@
 ticker,company,sector,rating,score,exp_rel_1w_pct,close,forecast_1w,forecast_change_pct,past_1m_pct,peer_1y_pct,eps_surprise_pct,earnings_reaction_pct,earnings_this_week,next_earnings,pe_trailing,pe_forward,price_to_book,roe_pct,revenue_growth_pct,debt_to_equity,as_of
-QBR-B,Quebecor,Telecom,Underpriced,1.24,0.16,61.47,61.57,0.17,-21.84,55.76,8.2,7.5,,,,,,,,,2026-12-07
-ATZ,Aritzia,Consumer discretionary,Underpriced,1.01,0.13,147.67,148.2,0.36,-4.84,20.53,24.76,16.0,,2027-01-08,,,,,,,2026-12-07
-FM,First Quantum Minerals,Base metals,Underpriced,0.91,0.12,27.44,27.58,0.51,-17.78,3.51,70.59,-2.03,,,,,,,,,2026-12-07
-FFH,Fairfax Financial,Insurance & asset mgmt,Underpriced,0.78,0.1,2753.38,2758.14,0.17,2.96,-4.37,85.79,9.74,,,,,,,,,2026-12-07
-EMP-A,Empire Company,Staples & retail,Underpriced,0.57,0.08,48.17,48.21,0.08,-2.5,-8.33,,,Yes,2026-12-10,,,,,,,2026-12-07
-DOL,Dollarama,Staples & retail,Underpriced,0.5,0.07,224.73,225.06,0.14,4.2,-3.24,2.38,2.32,Yes,2026-12-10,,,,,,,2026-12-07
-ALA,AltaGas,Pipelines,Underpriced,0.49,0.06,55.71,55.73,0.03,4.85,12.54,81.25,-1.29,,,,,,,,,2026-12-07
-WCN,Waste Connections,Industrials,Underpriced,0.46,0.06,256.87,257.08,0.08,-3.77,18.14,3.95,7.9,,,,,,,,,2026-12-07
-GMIN,G Mining Ventures,Gold & silver,Underpriced,0.45,0.06,49.71,49.98,0.54,5.16,27.07,6.98,10.39,,,,,,,,,2026-12-07
-HBM,Hudbay Minerals,Base metals,Underpriced,0.4,0.05,27.55,27.69,0.52,-6.77,21.96,0.0,4.52,,,,,,,,,2026-12-07
-CGG,China Gold International,Gold & silver,Underpriced,0.39,0.05,27.35,27.47,0.44,-17.41,3.87,,,,,,,,,,,2026-12-07
-BTO,B2Gold,Gold & silver,Underpriced,0.35,0.05,7.21,7.25,0.49,-5.23,7.81,16.67,2.59,,,,,,,,,2026-12-07
-CLS,Celestica,Tech,Underpriced,0.33,0.04,269.23,270.29,0.39,-8.17,-55.18,11.49,18.77,,,,,,,,,2026-12-07
-LUN,Lundin Mining,Base metals,Underpriced,0.32,0.04,26.01,26.13,0.46,-12.79,21.09,6.67,-3.4,,,,,,,,,2026-12-07
-CNR,Canadian National Railway,Rail & trucking,Underpriced,0.3,0.04,180.95,181.18,0.12,3.22,17.82,3.85,8.06,,,,,,,,,2026-12-07
-CTC-A,Canadian Tire,Consumer discretionary,Underpriced,0.29,0.04,226.86,227.09,0.1,10.21,24.22,12.37,8.17,,,,,,,,,2026-12-07
-IFC,Intact Financial,Insurance & asset mgmt,Underpriced,0.25,0.03,279.9,280.09,0.07,1.4,-13.54,20.6,8.2,,,,,,,,,2026-12-07
-GFL,GFL Environmental,Industrials,Underpriced,0.23,0.03,59.29,59.34,0.08,-9.81,9.03,-7.14,3.11,,,,,,,,,2026-12-07
-IMG,IAMGOLD,Gold & silver,Underpriced,0.22,0.03,26.28,26.41,0.51,-0.61,3.71,7.69,5.75,,,,,,,,,2026-12-07
-SAP,Saputo,Staples & retail,Underpriced,0.22,0.03,45.34,45.35,0.03,3.5,3.99,12.24,6.95,,,,,,,,,2026-12-07
-CNQ,Canadian Natural Resources,Oil & gas producers,Fairly priced,0.21,0.03,67.0,67.0,0.0,-2.21,8.22,17.86,0.2,,,,,,,,,2026-12-07
-CP,CPKC,Rail & trucking,Fairly priced,0.2,0.03,134.73,134.88,0.11,3.6,11.46,-2.29,9.09,,,,,,,,,2026-12-07
-DPM,Dundee Precious Metals,Gold & silver,Fairly priced,0.2,0.03,49.1,49.31,0.44,-11.37,30.37,-12.0,-2.52,,,,,,,,,2026-12-07
-MG,Magna International,Consumer discretionary,Fairly priced,0.18,0.02,90.26,90.45,0.21,4.04,19.35,13.66,2.0,,,,,,,,,2026-12-07
-SU,Suncor Energy,Oil & gas producers,Fairly priced,0.17,0.02,96.78,96.78,0.0,0.35,17.41,12.46,0.15,,,,,,,,,2026-12-07
-FNV,Franco-Nevada,Gold & silver,Fairly priced,0.17,0.02,380.5,381.72,0.32,5.64,21.87,9.25,3.33,,,,,,,,,2026-12-07
-IGM,IGM Financial,Insurance & asset mgmt,Fairly priced,0.16,0.02,86.06,86.21,0.18,5.58,16.35,4.14,6.14,,,,,,,,,2026-12-07
-CS,Capstone Copper,Base metals,Fairly priced,0.15,0.02,9.0,9.04,0.46,-19.98,-20.93,0.0,-0.43,,,,,,,,,2026-12-07
-CM,CIBC,Banks,Fairly priced,0.14,0.02,155.42,155.67,0.16,-4.57,-3.03,2.38,4.29,,,,,,,,,2026-12-07
-CCL-B,CCL Industries,"Fertilizer, uranium, packaging",Fairly priced,0.13,0.02,105.08,105.16,0.08,5.71,29.9,3.03,2.19,,,,,,,,,2026-12-07
-AG,First Majestic Silver,Gold & silver,Fairly priced,0.12,0.02,18.14,18.24,0.56,-16.38,-22.01,17.39,-3.82,,,,,,,,,2026-12-07
-IMO,Imperial Oil,Oil & gas producers,Fairly priced,0.12,0.02,174.09,174.16,0.04,-0.98,-5.16,4.5,5.93,,,,,,,,,2026-12-07
-CSU,Constellation Software,Tech,Fairly priced,0.12,0.02,3032.51,3034.76,0.07,-15.09,25.39,-16.61,-4.55,,,,,,,,,2026-12-07
-BMO,Bank of Montreal,Banks,Fairly priced,0.11,0.02,227.15,227.51,0.16,-6.09,1.24,0.54,1.94,,,,,,,,,2026-12-07
-X,TMX Group,Insurance & asset mgmt,Fairly priced,0.09,0.01,64.04,64.08,0.07,4.49,4.84,10.53,4.13,,,,,,,,,2026-12-07
-SSRM,SSR Mining,Gold & silver,Fairly priced,0.08,0.01,36.24,36.43,0.52,-10.01,13.37,-3.03,-3.44,,,,,,,,,2026-12-07
-TIH,Toromont,Industrials,Fairly priced,0.08,0.01,189.14,189.4,0.14,2.97,14.92,10.43,0.51,,,,,,,,,2026-12-07
-ABX,Barrick,Gold & silver,Fairly priced,0.06,0.01,52.07,52.27,0.39,-8.92,-8.02,3.8,-0.2,,,,,,,,,2026-12-07
-BNS,Scotiabank,Banks,Fairly priced,0.06,0.01,118.21,118.36,0.13,-9.15,3.36,0.0,-2.05,,,,,,,,,2026-12-07
-WPM,Wheaton Precious Metals,Gold & silver,Fairly priced,0.05,0.01,197.78,198.64,0.43,3.04,16.34,1.12,2.15,,,,,,,,,2026-12-07
-NA,National Bank of Canada,Banks,Fairly priced,0.05,0.01,209.72,210.01,0.14,-2.3,-7.25,1.23,4.41,,,,,,,,,2026-12-07
-NTR,Nutrien,"Fertilizer, uranium, packaging",Fairly priced,0.05,0.01,96.52,96.57,0.05,-4.4,36.93,-21.79,-0.99,,,,,,,,,2026-12-07
-AEM,Agnico Eagle Mines,Gold & silver,Fairly priced,0.04,0.01,255.97,256.99,0.4,-5.35,5.41,1.95,-1.16,,,,,,,,,2026-12-07
-PPL,Pembina Pipeline,Pipelines,Fairly priced,0.02,0.0,73.69,73.7,0.01,7.8,9.69,13.24,2.5,,,,,,,,,2026-12-07
-BCE,BCE,Telecom,Fairly priced,0.01,0.0,30.57,30.56,-0.02,0.0,0.15,5.71,1.75,,,,,,,,,2026-12-07
-FTS,Fortis,Utilities & REIT,Fairly priced,0.01,0.0,85.96,85.95,-0.01,2.01,10.95,4.55,0.68,,,,,,,,,2026-12-07
-DSV,Discovery Silver,Gold & silver,Fairly priced,0.01,0.0,10.85,10.91,0.52,-2.19,17.81,0.0,-2.39,,,,,,,,,2026-12-07
-CVE,Cenovus Energy,Oil & gas producers,Fairly priced,0.0,0.0,39.82,39.81,-0.01,2.75,9.29,16.34,-2.22,,,,,,,,,2026-12-07
-CAE,CAE,Industrials,Fairly priced,-0.0,-0.0,41.23,41.28,0.12,8.4,-5.27,26.92,1.75,,,,,,,,,2026-12-07
-ATD,Alimentation Couche-Tard,Staples & retail,Fairly priced,-0.01,-0.0,84.88,84.93,0.06,2.28,-1.13,6.33,2.72,,,,,,,,,2026-12-07
-RY,Royal Bank of Canada,Banks,Fairly priced,-0.02,-0.0,268.07,268.36,0.11,-5.83,-5.68,-0.24,0.4,,,,,,,,,2026-12-07
-ELD,Eldorado Gold,Gold & silver,Fairly priced,-0.02,-0.0,44.95,45.14,0.43,-10.88,3.5,-9.26,-2.53,,,,,,,,,2026-12-07
-TD,Toronto-Dominion Bank,Banks,Fairly priced,-0.03,-0.0,159.17,159.36,0.12,-8.29,11.36,-2.01,-5.18,,,,,,,,,2026-12-07
-LUG,Lundin Gold,Gold & silver,Fairly priced,-0.03,-0.0,99.46,99.86,0.4,1.01,-12.47,8.18,3.48,,,,,,,,,2026-12-07
-GWO,Great-West Lifeco,Insurance & asset mgmt,Fairly priced,-0.03,-0.0,93.99,94.03,0.05,4.85,28.57,3.5,-2.76,,,,,,,,,2026-12-07
-TRI,Thomson Reuters,Tech,Fairly priced,-0.06,-0.01,156.43,156.46,0.02,-0.9,11.52,-4.71,-0.48,,,,,,,,,2026-12-07
-MFC,Manulife Financial,Insurance & asset mgmt,Fairly priced,-0.06,-0.01,59.91,59.97,0.1,-1.0,1.08,5.08,-0.96,,,,,,,,,2026-12-07
-FSV,FirstService,Industrials,Fairly priced,-0.09,-0.01,227.42,227.67,0.11,5.11,2.4,1.07,3.16,,,,,,,,,2026-12-07
-L,Loblaw Companies,Staples & retail,Fairly priced,-0.09,-0.01,71.78,71.77,-0.01,3.3,7.19,0.0,1.08,,,,,,,,,2026-12-07
-TOI,Topicus,Tech,Fairly priced,-0.09,-0.01,92.42,92.41,-0.01,-12.55,3.4,-66.15,7.11,,,,,,,,,2026-12-07
-PAAS,Pan American Silver,Gold & silver,Fairly priced,-0.09,-0.01,50.91,51.13,0.43,-12.87,-20.35,4.55,-4.23,,,,,,,,,2026-12-07
-EQX,Equinox Gold,Gold & silver,Fairly priced,-0.09,-0.01,14.35,14.42,0.46,-12.12,-32.1,5.56,-1.15,,,,,,,,,2026-12-07
-OTEX,Open Text,Tech,Fairly priced,-0.1,-0.01,31.83,31.86,0.09,-8.72,-11.01,12.9,-6.57,,,,,,,,,2026-12-07
-TRP,TC Energy,Pipelines,Fairly priced,-0.11,-0.01,94.91,94.92,0.01,8.11,-2.07,6.82,3.88,,,,,,,,,2026-12-07
-RBA,RB Global,Industrials,Fairly priced,-0.11,-0.01,135.81,135.92,0.08,3.3,-3.66,3.0,2.17,,,,,,,,,2026-12-07
-FTT,Finning,Industrials,Fairly priced,-0.12,-0.02,85.04,85.21,0.2,-3.74,13.32,-4.0,-4.72,,,,,,,,,2026-12-07
-IAG,iA Financial,Insurance & asset mgmt,Fairly priced,-0.13,-0.02,217.07,217.19,0.06,3.53,7.65,6.9,-2.25,,,,,,,,,2026-12-07
-CU,Canadian Utilities,Utilities & REIT,Fairly priced,-0.14,-0.02,55.48,55.45,-0.05,6.11,16.07,0.0,-0.74,,,,,,,,,2026-12-07
-DSG,Descartes Systems,Tech,Fairly priced,-0.15,-0.02,127.72,127.76,0.03,-3.8,20.86,-15.49,-3.99,,,,,,,,,2026-12-07
-WN,George Weston,Staples & retail,Fairly priced,-0.15,-0.02,119.24,119.23,-0.01,8.72,8.19,2.86,1.77,,,,,,,,,2026-12-07
-POW,Power Corporation of Canada,Insurance & asset mgmt,Fairly priced,-0.17,-0.02,96.2,96.26,0.07,5.16,18.53,-4.97,-1.46,,,,,,,,,2026-12-07
-K,Kinross Gold,Gold & silver,Fairly priced,-0.19,-0.02,28.37,28.48,0.39,-9.81,-33.91,11.11,-3.48,,,,,,,,,2026-12-07
-ATRL,AtkinsRealis,Industrials,Fairly priced,-0.19,-0.03,92.14,92.29,0.16,4.51,-7.9,9.09,-0.08,,,,,,,,,2026-12-07
-SHOP,Shopify,Tech,Fairly priced,-0.2,-0.03,209.63,210.2,0.27,-0.4,-12.68,6.52,-1.48,,,,,,,,,2026-12-07
-HUT,Hut 8,Tech,Fairly priced,-0.21,-0.03,80.71,81.06,0.44,8.11,3.26,,,,,,,,,,,2026-12-07
-H,Hydro One,Utilities & REIT,Fairly priced,-0.21,-0.03,58.7,58.68,-0.04,1.75,-1.0,-2.86,-0.45,,,,,,,,,2026-12-07
-GIB-A,CGI,Tech,Fairly priced,-0.22,-0.03,122.48,122.49,0.01,4.1,14.43,0.43,-3.93,,,,,,,,,2026-12-07
-MRU,Metro,Staples & retail,Fairly priced,-0.22,-0.03,95.57,95.55,-0.02,-3.13,-6.68,0.0,-3.36,,,,,,,,,2026-12-07
-KEY,Keyera,Pipelines,Fairly priced,-0.23,-0.03,55.76,55.74,-0.04,9.53,-2.28,15.22,-1.13,,,,,,,,,2026-12-07
-CHP-UN,Choice Properties REIT,Utilities & REIT,Overpriced,-0.24,-0.03,16.2,16.2,0.01,5.47,-7.81,,,,,,,,,,,2026-12-07
-EMA,Emera,Utilities & REIT,Overpriced,-0.24,-0.03,75.19,75.15,-0.06,4.91,3.14,-4.49,0.13,,,,,,,,,2026-12-07
-QSR,Restaurant Brands International,Consumer discretionary,Overpriced,-0.25,-0.03,114.3,114.31,0.01,4.17,12.05,0.65,-4.44,,,,,,,,,2026-12-07
-BAM,Brookfield Asset Management,Insurance & asset mgmt,Overpriced,-0.33,-0.04,74.99,75.08,0.12,1.17,-25.2,0.0,0.73,,,,,,,,,2026-12-07
-SLF,Sun Life Financial,Insurance & asset mgmt,Overpriced,-0.35,-0.05,100.24,100.27,0.03,0.14,10.26,1.99,-9.78,,,,,,,,,2026-12-07
-AGI,Alamos Gold,Gold & silver,Overpriced,-0.38,-0.05,42.34,42.49,0.36,-5.84,-22.28,-2.22,-5.13,,,,,,,,,2026-12-07
-WCP,Whitecap Resources,Oil & gas producers,Overpriced,-0.38,-0.05,16.49,16.48,-0.06,-0.71,4.8,-10.0,-6.24,,,,,,,,,2026-12-07
-STN,Stantec,Industrials,Overpriced,-0.39,-0.05,129.06,129.13,0.05,20.61,-27.82,6.18,10.77,,,,,,,,,2026-12-07
-CCO,Cameco,"Fertilizer, uranium, packaging",Overpriced,-0.45,-0.06,92.68,92.94,0.28,-7.99,-66.83,,,,,,,,,,,2026-12-07
-BN,Brookfield Corporation,Insurance & asset mgmt,Overpriced,-0.47,-0.06,59.49,59.56,0.12,1.73,-44.16,,,,,,,,,,,2026-12-07
-RCI-B,Rogers Communications,Telecom,Overpriced,-0.47,-0.06,52.25,52.22,-0.05,10.33,-14.2,4.03,-1.16,,,,,,,,,2026-12-07
-ENB,Enbridge,Pipelines,Overpriced,-0.48,-0.06,69.03,69.0,-0.05,5.7,-18.31,0.0,-2.11,,,,,,,,,2026-12-07
-SOBO,South Bow,Pipelines,Overpriced,-0.52,-0.07,50.39,50.36,-0.06,13.77,0.45,11.9,-6.1,,,,,,,,,2026-12-07
-IVN,Ivanhoe Mines,Base metals,Overpriced,-0.69,-0.09,6.5,6.52,0.26,-24.2,-71.12,-33.33,-5.03,,,,,,,,,2026-12-07
-CPX,Capital Power,Utilities & REIT,Overpriced,-0.78,-0.1,82.69,82.69,0.0,26.23,-21.36,10.75,-0.25,,,,,,,,,2026-12-07
-TOU,Tourmaline Oil,Oil & gas producers,Overpriced,-0.85,-0.11,62.54,62.44,-0.17,-0.78,-34.55,-50.48,2.42,,,,,,,,,2026-12-07
-WSP,WSP Global,Industrials,Overpriced,-0.88,-0.12,202.23,202.28,0.03,10.84,-33.92,0.31,-6.14,,,,,,,,,2026-12-07
-TFII,TFI International,Rail & trucking,Overpriced,-1.0,-0.13,134.23,134.3,0.05,0.19,-29.29,-4.02,-18.11,,,,,,,,,2026-12-07
-T,Telus,Telecom,Overpriced,-1.02,-0.14,14.56,14.54,-0.16,12.81,-41.71,-5.88,-5.15,,,,,,,,,2026-12-07
-GIL,Gildan,Consumer discretionary,Overpriced,-1.28,-0.17,47.86,47.86,0.01,-1.64,-76.15,-2.53,-18.09,,,,,,,,,2026-12-07
+QBR-B,Quebecor,Telecom,Underpriced,1.16,0.35,61.39,61.6,0.35,-21.67,56.1,8.2,7.5,,,14.11,12.55,4.75,35.87,3.5,223.4,2026-12-08
+ATZ,Aritzia,Consumer discretionary,Underpriced,0.98,0.3,153.15,153.95,0.52,-5.65,20.24,24.76,16.0,,2027-01-08,30.88,23.79,11.69,44.01,44.1,79.21,2026-12-08
+FM,First Quantum Minerals,Base metals,Underpriced,0.9,0.27,28.44,28.63,0.66,-21.04,2.52,70.59,-2.03,,,98.07,10.99,1.46,0.87,55.0,64.84,2026-12-08
+FFH,Fairfax Financial,Insurance & asset mgmt,Underpriced,0.75,0.23,2800.0,2808.3,0.3,3.42,-2.42,85.79,9.74,,,10.34,11.8,1.48,15.63,1.9,47.07,2026-12-08
+HBM,Hudbay Minerals,Base metals,Underpriced,0.54,0.16,27.59,27.76,0.63,-15.32,23.21,0.0,4.52,,,13.01,10.19,1.76,14.33,120.8,19.35,2026-12-08
+DOL,Dollarama,Staples & retail,Underpriced,0.52,0.16,221.77,222.29,0.24,1.68,-3.57,2.38,2.32,Yes,2026-12-10,44.53,37.85,40.4,93.09,17.6,399.8,2026-12-08
+GMIN,G Mining Ventures,Gold & silver,Underpriced,0.49,0.15,48.98,49.29,0.63,0.06,22.32,6.98,10.39,,,24.01,19.26,2.77,13.54,6.8,0.84,2026-12-08
+BTO,B2Gold,Gold & silver,Underpriced,0.46,0.14,7.12,7.16,0.58,-11.85,9.46,16.67,2.59,,,6.25,5.81,1.53,31.35,6.8,12.4,2026-12-08
+CLS,Celestica,Tech,Underpriced,0.44,0.13,272.73,274.04,0.48,-14.28,-51.9,11.49,18.77,,,18.54,8.71,3.94,30.23,82.5,16.59,2026-12-08
+ALA,AltaGas,Pipelines,Underpriced,0.43,0.13,56.51,56.57,0.1,5.87,11.79,81.25,-1.29,,,28.26,21.63,1.92,6.63,32.1,110.64,2026-12-08
+WCN,Waste Connections,Industrials,Underpriced,0.41,0.12,257.9,258.27,0.14,-3.88,17.6,3.95,7.9,,,41.66,29.76,5.83,14.19,7.3,123.96,2026-12-08
+LUN,Lundin Mining,Base metals,Underpriced,0.4,0.12,26.39,26.53,0.54,-18.42,23.19,6.67,-3.4,,,11.47,12.71,2.23,25.12,16.3,3.52,2026-12-08
+EMP-A,Empire Company,Staples & retail,Underpriced,0.39,0.12,47.26,47.32,0.12,-5.05,-8.98,0.0,-3.4,Yes,2026-12-10,48.72,12.41,2.07,4.88,2.5,147.52,2026-12-08
+CNR,Canadian National Railway,Rail & trucking,Underpriced,0.38,0.11,178.13,178.49,0.2,-0.74,21.18,3.85,8.06,,,22.38,19.77,4.88,22.45,14.6,108.79,2026-12-08
+IMG,IAMGOLD,Gold & silver,Underpriced,0.33,0.1,25.98,26.13,0.58,-7.31,3.91,7.69,5.75,,,8.33,8.32,2.27,34.91,21.2,11.7,2026-12-08
+CTC-A,Canadian Tire,Consumer discretionary,Underpriced,0.31,0.09,222.55,222.89,0.15,8.36,23.69,12.37,8.17,,,16.09,14.27,1.94,11.96,5.3,161.84,2026-12-08
+DPM,Dundee Precious Metals,Gold & silver,Underpriced,0.3,0.09,47.62,47.86,0.5,-19.43,29.24,-12.0,-2.52,,,10.85,8.59,2.53,25.7,16.5,0.28,2026-12-08
+CP,CPKC,Rail & trucking,Underpriced,0.29,0.09,131.38,131.61,0.18,-0.94,13.89,-2.29,9.09,,,30.34,22.22,2.5,8.27,15.2,55.28,2026-12-08
+IGM,IGM Financial,Insurance & asset mgmt,Underpriced,0.27,0.08,87.05,87.26,0.24,0.62,19.41,4.14,6.14,,,14.8,14.48,2.04,14.64,32.9,26.21,2026-12-08
+FNV,Franco-Nevada,Gold & silver,Underpriced,0.23,0.07,379.15,380.55,0.37,1.97,23.29,9.25,3.33,,,33.76,31.73,5.92,20.08,13.4,,2026-12-08
+CGG,China Gold International,Gold & silver,Fairly priced,0.23,0.07,27.77,27.9,0.46,-14.99,-0.9,,,,,8.96,8.61,2.65,34.44,31.6,15.81,2026-12-08
+SAP,Saputo,Staples & retail,Fairly priced,0.23,0.07,45.22,45.25,0.07,2.46,5.26,12.24,6.95,,,25.4,19.29,2.51,10.8,3.6,43.61,2026-12-08
+TIH,Toromont,Industrials,Fairly priced,0.18,0.06,189.54,189.88,0.18,-2.34,17.21,10.43,0.51,,,27.51,19.51,4.3,16.74,25.7,23.71,2026-12-08
+MG,Magna International,Consumer discretionary,Fairly priced,0.18,0.05,89.75,89.97,0.24,2.66,18.57,13.66,2.0,,,21.07,8.13,1.43,7.09,-3.9,53.99,2026-12-08
+CNQ,Canadian Natural Resources,Oil & gas producers,Fairly priced,0.18,0.05,67.37,67.39,0.03,-0.74,10.95,17.86,0.55,,,9.94,11.41,2.94,32.38,34.4,41.71,2026-12-08
+IFC,Intact Financial,Insurance & asset mgmt,Fairly priced,0.17,0.05,282.58,282.82,0.09,3.06,-14.94,20.6,8.2,,,17.37,15.59,2.44,14.44,-1.7,23.45,2026-12-08
+WPM,Wheaton Precious Metals,Gold & silver,Fairly priced,0.17,0.05,197.27,198.21,0.48,-2.7,19.2,1.12,2.15,,,30.87,28.61,6.36,23.1,62.0,16.0,2026-12-08
+AG,First Majestic Silver,Gold & silver,Fairly priced,0.16,0.05,18.04,18.15,0.59,-21.59,-23.2,17.39,-3.82,,,17.18,13.45,2.08,14.41,38.3,9.72,2026-12-08
+GFL,GFL Environmental,Industrials,Fairly priced,0.16,0.05,58.59,58.65,0.1,-10.09,6.31,-7.14,3.11,,,,45.24,2.18,-2.97,27.2,104.0,2026-12-08
+SSRM,SSR Mining,Gold & silver,Fairly priced,0.16,0.05,35.82,36.02,0.55,-15.54,14.62,-3.03,-3.44,,,8.2,8.17,1.56,14.42,16.0,0.07,2026-12-08
+CS,Capstone Copper,Base metals,Fairly priced,0.15,0.05,9.15,9.19,0.49,-24.58,-23.47,0.0,-0.43,,,15.78,7.92,1.35,10.16,19.0,34.99,2026-12-08
+ABX,Barrick,Gold & silver,Fairly priced,0.14,0.04,51.26,51.48,0.42,-14.86,-6.88,3.8,-0.2,,,9.44,8.8,2.16,27.01,22.3,12.53,2026-12-08
+AEM,Agnico Eagle Mines,Gold & silver,Fairly priced,0.12,0.04,256.19,257.29,0.43,-9.8,8.69,1.95,-1.16,,,15.04,15.85,3.11,23.24,17.1,1.11,2026-12-08
+CM,CIBC,Banks,Fairly priced,0.11,0.03,156.78,157.05,0.17,-4.98,-2.74,2.38,4.29,,,15.05,13.79,2.17,15.57,8.4,,2026-12-08
+BMO,Bank of Montreal,Banks,Fairly priced,0.1,0.03,227.68,228.08,0.17,-7.65,0.79,0.54,1.94,,,17.93,12.37,1.85,10.76,4.3,,2026-12-08
+SU,Suncor Energy,Oil & gas producers,Fairly priced,0.09,0.03,97.63,97.64,0.01,3.26,21.29,12.46,-0.31,,,10.38,9.49,2.28,23.46,50.4,29.07,2026-12-08
+ELD,Eldorado Gold,Gold & silver,Fairly priced,0.09,0.03,44.05,44.25,0.46,-17.87,5.72,-9.26,-2.53,,,10.54,6.81,1.18,12.27,17.7,28.7,2026-12-08
+DSV,Discovery Silver,Gold & silver,Fairly priced,0.09,0.03,10.81,10.87,0.55,-7.57,18.07,0.0,-2.39,,,22.52,14.95,7.96,38.12,56.7,1.01,2026-12-08
+CCL-B,CCL Industries,"Fertilizer, uranium, packaging",Fairly priced,0.08,0.02,105.05,105.14,0.09,5.63,27.03,3.03,2.19,,,21.98,19.16,3.16,14.69,12.9,49.06,2026-12-08
+IMO,Imperial Oil,Oil & gas producers,Fairly priced,0.07,0.02,175.72,175.8,0.05,1.07,-1.08,4.5,5.65,,,13.98,11.17,3.39,25.24,34.9,17.27,2026-12-08
+NTR,Nutrien,"Fertilizer, uranium, packaging",Fairly priced,0.06,0.02,94.5,94.56,0.06,-7.68,35.86,-21.79,-0.99,,,14.86,12.96,1.24,8.76,1.2,54.8,2026-12-08
+X,TMX Group,Insurance & asset mgmt,Fairly priced,0.06,0.02,64.62,64.67,0.07,4.15,3.75,10.53,4.13,,,30.48,23.67,3.59,12.39,17.3,55.43,2026-12-08
+NA,National Bank of Canada,Banks,Fairly priced,0.05,0.01,209.94,210.24,0.14,-3.54,-5.87,1.23,4.41,,,16.77,12.97,2.42,14.59,7.3,,2026-12-08
+BNS,Scotiabank,Banks,Fairly priced,0.02,0.01,119.19,119.34,0.13,-10.03,3.23,0.0,-2.05,,,14.64,11.36,1.66,12.09,6.3,,2026-12-08
+PPL,Pembina Pipeline,Pipelines,Fairly priced,0.01,0.0,74.18,74.19,0.01,7.43,9.05,13.24,2.5,,,21.95,23.28,2.79,12.1,21.7,79.68,2026-12-08
+ATD,Alimentation Couche-Tard,Staples & retail,Fairly priced,-0.01,-0.0,84.04,84.09,0.06,0.8,-1.25,6.33,2.72,,,17.73,16.91,3.21,19.24,26.2,88.71,2026-12-08
+EQX,Equinox Gold,Gold & silver,Fairly priced,-0.02,-0.01,14.18,14.25,0.47,-18.0,-31.34,5.56,-1.15,,,24.45,7.35,1.18,7.16,79.2,7.7,2026-12-08
+FTS,Fortis,Utilities & REIT,Fairly priced,-0.03,-0.01,85.05,85.03,-0.02,1.96,10.21,4.55,0.68,,,24.16,21.9,1.81,7.55,6.0,135.04,2026-12-08
+GWO,Great-West Lifeco,Insurance & asset mgmt,Fairly priced,-0.03,-0.01,94.45,94.49,0.04,3.41,28.69,3.5,-2.76,,,19.88,14.88,2.97,14.36,6.0,28.35,2026-12-08
+CAE,CAE,Industrials,Fairly priced,-0.03,-0.01,42.45,42.5,0.11,8.73,-5.68,26.92,1.75,,,50.54,27.66,2.49,5.24,-2.6,56.26,2026-12-08
+LUG,Lundin Gold,Gold & silver,Fairly priced,-0.03,-0.01,98.89,99.28,0.4,-0.65,-12.51,8.18,3.48,,,16.93,17.05,29.6,107.65,41.6,,2026-12-08
+RY,Royal Bank of Canada,Banks,Fairly priced,-0.04,-0.01,269.97,270.23,0.1,-6.58,-5.37,-0.24,0.4,,,17.02,13.8,2.79,16.2,7.0,,2026-12-08
+FTT,Finning,Industrials,Fairly priced,-0.04,-0.01,86.96,87.14,0.2,-8.66,14.85,-4.0,-4.72,,,20.66,16.55,3.69,18.88,6.8,91.68,2026-12-08
+BCE,BCE,Telecom,Fairly priced,-0.05,-0.01,30.67,30.66,-0.04,1.05,-0.05,5.71,1.75,,,11.93,11.43,1.37,11.13,2.2,169.61,2026-12-08
+HUT,Hut 8,Tech,Fairly priced,-0.05,-0.02,81.63,82.0,0.45,1.49,7.31,,,,,,-64.28,4.56,-30.28,-14.9,396.9,2026-12-08
+MFC,Manulife Financial,Insurance & asset mgmt,Fairly priced,-0.07,-0.02,60.68,60.73,0.09,-2.14,1.46,5.08,-0.96,,,17.39,12.07,1.94,12.24,7.3,50.99,2026-12-08
+FSV,FirstService,Industrials,Fairly priced,-0.07,-0.02,229.0,229.23,0.1,3.22,2.54,1.07,3.16,,,50.66,24.25,7.3,12.12,5.8,125.88,2026-12-08
+RBA,RB Global,Industrials,Fairly priced,-0.07,-0.02,134.83,134.93,0.07,-0.19,-4.8,3.0,2.17,,,37.56,19.84,3.29,8.99,16.6,85.26,2026-12-08
+CSU,Constellation Software,Tech,Fairly priced,-0.08,-0.02,3052.76,3053.8,0.03,-10.55,20.57,-16.61,-4.55,,,48.4,15.87,10.7,24.22,19.1,113.11,2026-12-08
+L,Loblaw Companies,Staples & retail,Fairly priced,-0.08,-0.03,70.69,70.67,-0.03,1.86,7.15,0.0,1.08,,,31.7,24.84,7.03,23.94,3.6,144.48,2026-12-08
+TD,Toronto-Dominion Bank,Banks,Fairly priced,-0.09,-0.03,161.51,161.67,0.1,-8.32,9.95,-2.01,-5.18,,,16.25,13.03,2.15,13.53,8.1,,2026-12-08
+TRP,TC Energy,Pipelines,Fairly priced,-0.1,-0.03,95.35,95.34,-0.01,7.2,-1.08,6.82,3.88,,,25.7,24.13,3.88,12.15,8.8,168.38,2026-12-08
+PAAS,Pan American Silver,Gold & silver,Fairly priced,-0.11,-0.03,51.01,51.22,0.41,-15.54,-21.97,4.55,-4.23,,,9.68,9.36,2.02,22.39,17.7,11.4,2026-12-08
+ATRL,AtkinsRealis,Industrials,Fairly priced,-0.13,-0.04,92.94,93.07,0.14,0.89,-6.96,9.09,-0.08,,,34.81,19.21,2.77,8.18,10.7,33.38,2026-12-08
+CU,Canadian Utilities,Utilities & REIT,Fairly priced,-0.14,-0.04,54.66,54.62,-0.07,4.95,15.92,0.0,-0.74,,,390.43,19.54,3.0,1.88,13.9,184.15,2026-12-08
+K,Kinross Gold,Gold & silver,Fairly priced,-0.15,-0.05,27.91,28.01,0.37,-14.18,-34.49,11.11,-3.48,,,7.63,7.83,2.35,35.31,-1.5,7.47,2026-12-08
+WN,George Weston,Staples & retail,Fairly priced,-0.16,-0.05,119.18,119.14,-0.04,8.63,8.52,2.86,1.77,,,29.72,20.58,9.73,22.26,3.6,152.43,2026-12-08
+IAG,iA Financial,Insurance & asset mgmt,Fairly priced,-0.17,-0.05,219.71,219.76,0.02,3.37,6.38,6.9,-2.25,,,20.71,13.61,2.69,12.33,6.8,72.43,2026-12-08
+OTEX,Open Text,Tech,Fairly priced,-0.18,-0.06,32.41,32.43,0.05,-6.97,-10.44,12.9,-6.57,,,8.86,5.45,1.33,16.17,-4.0,145.21,2026-12-08
+DSG,Descartes Systems,Tech,Fairly priced,-0.19,-0.06,130.92,130.9,-0.02,-2.09,25.66,-15.49,-3.99,,,42.23,27.53,4.69,11.94,16.3,0.52,2026-12-08
+POW,Power Corporation of Canada,Insurance & asset mgmt,Fairly priced,-0.2,-0.06,96.89,96.92,0.03,4.64,17.24,-4.97,-1.46,,,21.2,13.81,2.53,11.18,8.4,49.0,2026-12-08
+TRI,Thomson Reuters,Tech,Fairly priced,-0.23,-0.07,159.4,159.33,-0.04,4.61,9.62,-4.71,-0.48,,,35.19,24.17,4.38,14.11,10.6,36.96,2026-12-08
+EMA,Emera,Utilities & REIT,Fairly priced,-0.23,-0.07,73.91,73.84,-0.09,3.48,3.7,-4.49,0.13,,,24.72,20.32,1.76,7.15,-5.8,150.3,2026-12-08
+H,Hydro One,Utilities & REIT,Fairly priced,-0.24,-0.07,57.91,57.86,-0.08,1.43,-1.44,-2.86,-0.45,,,24.75,24.14,2.63,10.9,8.4,148.46,2026-12-08
+SHOP,Shopify,Tech,Fairly priced,-0.24,-0.07,215.07,215.55,0.22,0.1,-12.53,6.52,-1.48,,,95.16,62.15,15.45,16.83,31.6,1.48,2026-12-08
+MRU,Metro,Staples & retail,Fairly priced,-0.26,-0.08,95.15,95.08,-0.08,-3.16,-7.12,0.0,-3.36,,,22.76,16.34,2.87,12.71,1.4,72.13,2026-12-08
+CHP-UN,Choice Properties REIT,Utilities & REIT,Fairly priced,-0.26,-0.08,16.23,16.22,-0.04,5.14,-7.98,,,,,20.54,15.91,1.06,11.76,0.8,257.33,2026-12-08
+KEY,Keyera,Pipelines,Fairly priced,-0.27,-0.08,56.45,56.4,-0.09,9.96,-4.37,15.22,-1.13,,,67.2,19.31,3.28,5.31,36.4,174.48,2026-12-08
+QSR,Restaurant Brands International,Consumer discretionary,Overpriced,-0.28,-0.08,113.14,113.09,-0.04,3.31,9.97,0.65,-4.44,,,17.9,18.29,7.13,39.05,3.1,283.5,2026-12-08
+GIB-A,CGI,Tech,Overpriced,-0.3,-0.09,124.56,124.49,-0.06,6.67,14.1,0.43,-3.93,,,14.62,11.74,2.43,17.49,3.3,39.0,2026-12-08
+STN,Stantec,Industrials,Overpriced,-0.32,-0.1,128.59,128.6,0.01,17.85,-28.22,6.18,10.77,,,26.68,18.43,4.22,16.19,9.4,80.93,2026-12-08
+SLF,Sun Life Financial,Insurance & asset mgmt,Overpriced,-0.33,-0.1,100.94,100.91,-0.03,-2.17,10.61,1.99,-9.78,,,18.9,11.79,2.28,11.55,0.7,56.15,2026-12-08
+AGI,Alamos Gold,Gold & silver,Overpriced,-0.34,-0.1,41.5,41.63,0.3,-10.13,-23.25,-2.22,-5.13,,,11.86,11.1,2.5,23.63,10.4,4.57,2026-12-08
+TOI,Topicus,Tech,Overpriced,-0.34,-0.1,93.0,92.9,-0.1,-5.9,-2.4,-66.15,7.11,,,33.94,20.19,8.59,27.98,14.7,61.05,2026-12-08
+CCO,Cameco,"Fertilizer, uranium, packaging",Overpriced,-0.36,-0.11,93.2,93.42,0.23,-12.92,-62.9,,,,,102.42,39.65,5.61,5.68,0.7,13.95,2026-12-08
+BAM,Brookfield Asset Management,Insurance & asset mgmt,Overpriced,-0.38,-0.11,76.71,76.75,0.05,1.24,-26.71,0.0,0.73,,,18.76,25.14,9.26,42.29,71.6,42.36,2026-12-08
+BN,Brookfield Corporation,Insurance & asset mgmt,Overpriced,-0.44,-0.13,60.12,60.15,0.05,-0.96,-43.45,,,,,43.25,11.86,2.22,3.15,13.1,163.78,2026-12-08
+SOBO,South Bow,Pipelines,Overpriced,-0.46,-0.14,51.24,51.17,-0.13,11.79,2.37,11.9,-6.1,,,16.53,19.15,2.86,17.63,9.1,204.39,2026-12-08
+RCI-B,Rogers Communications,Telecom,Overpriced,-0.48,-0.14,51.92,51.85,-0.13,10.58,-12.37,4.03,-1.16,,,32.25,11.18,1.7,4.41,1.8,205.29,2026-12-08
+ENB,Enbridge,Pipelines,Overpriced,-0.48,-0.15,69.38,69.29,-0.13,5.11,-17.77,0.0,-2.11,,,24.09,22.33,2.55,9.85,44.0,160.74,2026-12-08
+WCP,Whitecap Resources,Oil & gas producers,Overpriced,-0.5,-0.15,16.8,16.77,-0.16,2.97,5.44,-10.0,-6.54,,,13.23,9.28,1.76,13.73,38.0,23.99,2026-12-08
+CPX,Capital Power,Utilities & REIT,Overpriced,-0.71,-0.21,82.69,82.6,-0.11,23.29,-20.41,10.75,-0.25,,,,31.65,3.04,0.55,-32.7,147.58,2026-12-08
+IVN,Ivanhoe Mines,Base metals,Overpriced,-0.73,-0.22,6.61,6.62,0.14,-26.09,-72.05,-33.33,-5.03,,,44.07,15.31,1.11,2.25,103.9,24.84,2026-12-08
+WSP,WSP Global,Industrials,Overpriced,-0.87,-0.26,202.95,202.71,-0.12,9.29,-35.81,0.31,-6.14,,,27.76,15.68,2.55,10.06,16.6,79.66,2026-12-08
+TOU,Tourmaline Oil,Oil & gas producers,Overpriced,-0.94,-0.28,62.96,62.75,-0.33,1.01,-36.61,-50.48,2.47,,,30.12,13.77,1.49,5.05,27.2,8.95,2026-12-08
+T,Telus,Telecom,Overpriced,-1.06,-0.32,14.39,14.34,-0.34,13.36,-43.68,-5.88,-5.15,,,,19.92,1.7,-12.94,-0.9,220.92,2026-12-08
+TFII,TFI International,Rail & trucking,Overpriced,-1.07,-0.32,132.93,132.75,-0.14,-0.55,-35.07,-4.02,-18.11,,,22.15,13.63,2.77,13.1,13.4,106.02,2026-12-08
+GIL,Gildan,Consumer discretionary,Overpriced,-1.21,-0.36,47.75,47.66,-0.18,-6.87,-72.48,-2.53,-18.09,,,18.3,8.33,1.75,13.37,61.1,121.41,2026-12-08

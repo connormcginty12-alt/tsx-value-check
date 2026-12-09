@@ -85,7 +85,7 @@ date,action,ticker,company,price,value
 2026-12-07,Sell,CLS,Celestica Inc.,269.23,
 2026-12-07,Sell,BMO,Bank of Montreal,227.15,
 2026-12-07,Sell,RY,Royal Bank of Canada,268.07,
-2026-12-07,Sell,NA,National Bank of Canada,209.72,
+2026-12-07,Sell,,National Bank of Canada,209.72,
 2026-12-07,Buy,DOL,Dollarama Inc.,224.73,
 2026-12-07,Buy,WCN,Waste Connections Inc.,256.87,
 2026-12-07,Buy,IFC,Intact Financial Corporation,279.9,

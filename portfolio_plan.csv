@@ -1,15 +1,15 @@
 action,ticker,company,rank_today,score,rating
-Buy,CLS,Celestica Inc.,3,0.585,Underpriced
-Buy,CP,Canadian Pacific Kansas City Limited,7,0.33,Underpriced
-Buy,ABX,Barrick Mining Corporation,9,0.266,Fairly priced
-Buy,FNV,Franco-Nevada Corporation,10,0.248,Underpriced
-Sell,CNQ,Canadian Natural Resources Limited,12,0.211,Fairly priced
-Sell,IFC,Intact Financial Corporation,15,0.193,Fairly priced
-Sell,CM,Canadian Imperial Bank of Commerce,17,0.175,Fairly priced
-Sell,SU,Suncor Energy Inc.,22,0.097,Fairly priced
-Hold,FM,First Quantum Minerals Ltd.,1,1.072,Underpriced
-Hold,FFH,Fairfax Financial Holdings Limited,2,0.778,Underpriced
-Hold,DOL,Dollarama Inc.,4,0.536,Underpriced
-Hold,WCN,Waste Connections Inc.,5,0.47,Underpriced
-Hold,CNR,Canadian National Railway Company,6,0.418,Underpriced
-Hold,CTC-A,Canadian Tire Corporation Limited,8,0.285,Underpriced
+Buy,TECK-B,Teck Resources Limited,2,0.964,Underpriced
+Buy,CLS,Celestica Inc.,5,0.513,Underpriced
+Buy,CP,Canadian Pacific Kansas City Limited,7,0.364,Underpriced
+Buy,SAP,Saputo Inc.,9,0.293,Underpriced
+Sell,IFC,Intact Financial Corporation,11,0.274,Underpriced
+Sell,CNQ,Canadian Natural Resources Limited,13,0.206,Fairly priced
+Sell,SU,Suncor Energy Inc.,23,0.094,Fairly priced
+Sell,DOL,Dollarama Inc.,40,-0.116,Fairly priced
+Hold,FM,First Quantum Minerals Ltd.,1,1.067,Underpriced
+Hold,FFH,Fairfax Financial Holdings Limited,3,0.862,Underpriced
+Hold,WCN,Waste Connections Inc.,4,0.598,Underpriced
+Hold,CNR,Canadian National Railway Company,6,0.444,Underpriced
+Hold,CTC-A,Canadian Tire Corporation Limited,8,0.328,Underpriced
+Hold,CM,Canadian Imperial Bank of Commerce,10,0.277,Underpriced

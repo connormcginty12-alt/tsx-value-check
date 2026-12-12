@@ -1,11 +1,11 @@
 ticker,company,since,entry_price,close,return_pct,value,weight_pct,rank_today,status
-FM,First Quantum Minerals Ltd.,2026-10-26,34.26,27.26,-20.43,,,1,Hold
-FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,2810.49,3.87,,,3,Hold
-DOL,Dollarama Inc.,2026-12-07,224.73,226.57,0.82,,,42,Would sell
-WCN,Waste Connections Inc.,2026-12-07,256.87,255.18,-0.66,,,5,Hold
-IFC,Intact Financial Corporation,2026-12-07,279.9,279.97,0.03,,,10,Hold
-CNQ,Canadian Natural Resources Limited,2026-12-07,67.0,67.18,0.27,,,13,Would sell
-CNR,Canadian National Railway Company,2026-12-07,180.95,175.44,-2.54,,,6,Hold
-CM,Canadian Imperial Bank of Commerce,2026-11-30,148.9,150.49,1.07,,,9,Hold
-CTC-A,Canadian Tire Corporation Limited,2026-12-07,226.86,219.71,-3.15,,,8,Hold
-SU,Suncor Energy Inc.,2026-12-07,96.78,97.45,0.69,,,20,Would sell
+FM,First Quantum Minerals Ltd.,2026-10-26,34.26,27.78,-18.91,,,1,Hold
+FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,2802.5,3.57,,,4,Hold
+DOL,Dollarama Inc.,2026-12-07,224.73,222.97,-0.78,,,39,Would sell
+WCN,Waste Connections Inc.,2026-12-07,256.87,252.89,-1.55,,,5,Hold
+IFC,Intact Financial Corporation,2026-12-07,279.9,278.94,-0.34,,,14,Would sell
+CNQ,Canadian Natural Resources Limited,2026-12-07,67.0,63.64,-5.01,,,9,Hold
+CNR,Canadian National Railway Company,2026-12-07,180.95,175.41,-2.56,,,7,Hold
+CM,Canadian Imperial Bank of Commerce,2026-11-30,148.9,148.56,-0.23,,,12,Would sell
+CTC-A,Canadian Tire Corporation Limited,2026-12-07,226.86,217.92,-3.94,,,6,Hold
+SU,Suncor Energy Inc.,2026-12-07,96.78,92.33,-4.6,,,15,Would sell

@@ -1,11 +1,11 @@
 ticker,company,since,entry_price,close,return_pct,value,weight_pct,rank_today,status
-FM,First Quantum Minerals Ltd.,2026-10-26,34.26,27.78,-18.91,,,1,Hold
-FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,2802.5,3.57,,,4,Hold
-DOL,Dollarama Inc.,2026-12-07,224.73,222.97,-0.78,,,39,Would sell
-WCN,Waste Connections Inc.,2026-12-07,256.87,252.89,-1.55,,,5,Hold
-IFC,Intact Financial Corporation,2026-12-07,279.9,278.94,-0.34,,,14,Would sell
-CNQ,Canadian Natural Resources Limited,2026-12-07,67.0,63.64,-5.01,,,9,Hold
-CNR,Canadian National Railway Company,2026-12-07,180.95,175.41,-2.56,,,7,Hold
-CM,Canadian Imperial Bank of Commerce,2026-11-30,148.9,148.56,-0.23,,,12,Would sell
-CTC-A,Canadian Tire Corporation Limited,2026-12-07,226.86,217.92,-3.94,,,6,Hold
-SU,Suncor Energy Inc.,2026-12-07,96.78,92.33,-4.6,,,15,Would sell
+TECK-B,Teck Resources Limited,2026-12-14,73.34,73.35,0.0,,,1,Hold
+FM,First Quantum Minerals Ltd.,2026-10-26,34.26,26.22,-23.47,,,2,Hold
+CLS,Celestica Inc.,2026-12-14,290.7,290.7,0.0,,,5,Hold
+FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,2769.9,2.37,,,3,Hold
+WCN,Waste Connections Inc.,2026-12-07,256.87,247.67,-3.58,,,4,Hold
+CTC-A,Canadian Tire Corporation Limited,2026-12-07,226.86,219.33,-3.32,,,6,Hold
+CNR,Canadian National Railway Company,2026-12-07,180.95,173.7,-3.51,,,7,Hold
+CP,Canadian Pacific Kansas City Limited,2026-12-14,128.98,128.98,0.0,,,9,Hold
+CNQ,Canadian Natural Resources Limited,2026-12-07,67.0,63.73,-4.88,,,8,Hold
+CVE,Cenovus Energy Inc.,2026-12-14,37.06,37.06,0.0,,,10,Hold

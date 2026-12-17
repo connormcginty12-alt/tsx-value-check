@@ -1,11 +1,13 @@
 action,ticker,company,rank_today,score,rating
-Hold,TECK-B,Teck Resources Limited,1,0.984,Underpriced
-Hold,FM,First Quantum Minerals Ltd.,2,0.948,Underpriced
-Hold,FFH,Fairfax Financial Holdings Limited,3,0.826,Underpriced
-Hold,WCN,Waste Connections Inc.,4,0.605,Underpriced
-Hold,CLS,Celestica Inc.,5,0.585,Underpriced
-Hold,CTC-A,Canadian Tire Corporation Limited,6,0.585,Underpriced
-Hold,CNR,Canadian National Railway Company,7,0.451,Underpriced
-Hold,CNQ,Canadian Natural Resources Limited,8,0.381,Underpriced
-Hold,CP,Canadian Pacific Kansas City Limited,9,0.351,Underpriced
-Hold,CVE,Cenovus Energy Inc.,10,0.329,Underpriced
+Buy,IMO,Imperial Oil Limited,6,0.5,Underpriced
+Buy,MG,Magna International Inc.,9,0.391,Underpriced
+Sell,CNQ,Canadian Natural Resources Limited,11,0.365,Underpriced
+Sell,CLS,Celestica Inc.,12,0.345,Underpriced
+Hold,TECK-B,Teck Resources Limited,1,0.902,Underpriced
+Hold,FM,First Quantum Minerals Ltd.,2,0.881,Underpriced
+Hold,FFH,Fairfax Financial Holdings Limited,3,0.75,Underpriced
+Hold,CTC-A,Canadian Tire Corporation Limited,4,0.639,Underpriced
+Hold,CNR,Canadian National Railway Company,5,0.551,Underpriced
+Hold,CP,Canadian Pacific Kansas City Limited,7,0.446,Underpriced
+Hold,WCN,Waste Connections Inc.,8,0.4,Underpriced
+Hold,CVE,Cenovus Energy Inc.,10,0.376,Underpriced

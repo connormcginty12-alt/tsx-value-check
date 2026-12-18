@@ -1,13 +1,13 @@
 action,ticker,company,rank_today,score,rating
-Buy,IMO,Imperial Oil Limited,6,0.5,Underpriced
-Buy,MG,Magna International Inc.,9,0.391,Underpriced
-Sell,CNQ,Canadian Natural Resources Limited,11,0.365,Underpriced
-Sell,CLS,Celestica Inc.,12,0.345,Underpriced
-Hold,TECK-B,Teck Resources Limited,1,0.902,Underpriced
-Hold,FM,First Quantum Minerals Ltd.,2,0.881,Underpriced
-Hold,FFH,Fairfax Financial Holdings Limited,3,0.75,Underpriced
-Hold,CTC-A,Canadian Tire Corporation Limited,4,0.639,Underpriced
-Hold,CNR,Canadian National Railway Company,5,0.551,Underpriced
-Hold,CP,Canadian Pacific Kansas City Limited,7,0.446,Underpriced
-Hold,WCN,Waste Connections Inc.,8,0.4,Underpriced
-Hold,CVE,Cenovus Energy Inc.,10,0.376,Underpriced
+Buy,MG,Magna International Inc.,9,0.462,Underpriced
+Buy,IMO,Imperial Oil Limited,10,0.45,Underpriced
+Sell,CVE,Cenovus Energy Inc.,14,0.322,Underpriced
+Sell,CNQ,Canadian Natural Resources Limited,17,0.258,Fairly priced
+Hold,CTC-A,Canadian Tire Corporation Limited,1,0.903,Underpriced
+Hold,FFH,Fairfax Financial Holdings Limited,2,0.699,Underpriced
+Hold,TECK-B,Teck Resources Limited,3,0.672,Underpriced
+Hold,FM,First Quantum Minerals Ltd.,4,0.589,Underpriced
+Hold,CNR,Canadian National Railway Company,5,0.588,Underpriced
+Hold,WCN,Waste Connections Inc.,6,0.555,Underpriced
+Hold,CP,Canadian Pacific Kansas City Limited,7,0.518,Underpriced
+Hold,CLS,Celestica Inc.,8,0.495,Underpriced

@@ -101,3 +101,7 @@ date,action,ticker,company,price,value
 2026-12-14,Buy,CLS,Celestica Inc.,290.7,
 2026-12-14,Buy,CP,Canadian Pacific Kansas City Limited,128.98,
 2026-12-14,Buy,CVE,Cenovus Energy Inc.,37.06,
+2026-12-21,Sell,CNQ,Canadian Natural Resources Limited,64.46,
+2026-12-21,Sell,CVE,Cenovus Energy Inc.,37.46,
+2026-12-21,Buy,MG,Magna International Inc.,86.8,
+2026-12-21,Buy,SAP,Saputo Inc.,43.64,

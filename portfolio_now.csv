@@ -1,11 +1,11 @@
 ticker,company,since,entry_price,close,return_pct,value,weight_pct,rank_today,status
-CTC-A,Canadian Tire Corporation Limited,2026-12-07,226.86,208.77,-7.97,,,2,Hold
-TECK-B,Teck Resources Limited,2026-12-14,73.34,67.7,-7.7,,,1,Hold
-FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,2913.7,7.68,,,3,Hold
-CNR,Canadian National Railway Company,2026-12-07,180.95,172.89,-3.96,,,4,Hold
-FM,First Quantum Minerals Ltd.,2026-10-26,34.26,27.86,-18.68,,,7,Hold
-WCN,Waste Connections Inc.,2026-12-07,256.87,246.47,-4.05,,,5,Hold
-CLS,Celestica Inc.,2026-12-14,290.7,324.94,11.78,,,14,Would sell
-CP,Canadian Pacific Kansas City Limited,2026-12-14,128.98,130.57,1.23,,,8,Hold
-MG,Magna International Inc.,2026-12-21,86.8,86.74,-0.07,,,10,Hold
-SAP,Saputo Inc.,2026-12-21,43.64,43.8,0.37,,,9,Hold
+CTC-A,Canadian Tire Corporation Limited,2026-12-07,226.86,211.24,-6.89,,,2,Hold
+TECK-B,Teck Resources Limited,2026-12-14,73.34,69.85,-4.77,,,1,Hold
+FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,2950.0,9.02,,,3,Hold
+CNR,Canadian National Railway Company,2026-12-07,180.95,176.08,-2.19,,,5,Hold
+FM,First Quantum Minerals Ltd.,2026-10-26,34.26,27.99,-18.3,,,19,Would sell
+WCN,Waste Connections Inc.,2026-12-07,256.87,247.98,-3.46,,,4,Hold
+CLS,Celestica Inc.,2026-12-14,290.7,327.32,12.6,,,34,Would sell
+CP,Canadian Pacific Kansas City Limited,2026-12-14,128.98,133.18,3.26,,,8,Hold
+MG,Magna International Inc.,2026-12-21,86.8,88.15,1.56,,,10,Hold
+SAP,Saputo Inc.,2026-12-21,43.64,43.03,-1.4,,,7,Hold

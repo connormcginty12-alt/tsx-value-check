@@ -1,13 +1,11 @@
 action,ticker,company,rank_today,score,rating
-Buy,CCL-B,CCL Industries Inc.,6,0.449,Underpriced
-Buy,FNV,Franco-Nevada Corporation,10,0.373,Underpriced
-Sell,FM,First Quantum Minerals Ltd.,11,0.32,Underpriced
-Sell,CLS,Celestica Inc.,43,-0.148,Fairly priced
-Hold,TECK-B,Teck Resources Limited,1,0.993,Underpriced
-Hold,CTC-A,Canadian Tire Corporation Limited,2,0.868,Underpriced
-Hold,WCN,Waste Connections Inc.,3,0.606,Underpriced
-Hold,FFH,Fairfax Financial Holdings Limited,4,0.588,Underpriced
-Hold,CNR,Canadian National Railway Company,5,0.552,Underpriced
-Hold,MG,Magna International Inc.,7,0.431,Underpriced
-Hold,SAP,Saputo Inc.,8,0.422,Underpriced
-Hold,CP,Canadian Pacific Kansas City Limited,9,0.405,Underpriced
+Hold,TECK-B,Teck Resources Limited,1,1.04,Underpriced
+Hold,WCN,Waste Connections Inc.,2,0.583,Underpriced
+Hold,CNR,Canadian National Railway Company,3,0.541,Underpriced
+Hold,FFH,Fairfax Financial Holdings Limited,4,0.518,Underpriced
+Hold,MG,Magna International Inc.,5,0.488,Underpriced
+Hold,FNV,Franco-Nevada Corporation,6,0.439,Underpriced
+Hold,SAP,Saputo Inc.,7,0.421,Underpriced
+Hold,CP,Canadian Pacific Kansas City Limited,8,0.417,Underpriced
+Hold,CCL-B,CCL Industries Inc.,9,0.388,Underpriced
+Hold,FM,First Quantum Minerals Ltd.,10,0.363,Underpriced

@@ -105,3 +105,7 @@ date,action,ticker,company,price,value
 2026-12-21,Sell,CVE,Cenovus Energy Inc.,37.46,
 2026-12-21,Buy,MG,Magna International Inc.,86.8,
 2026-12-21,Buy,SAP,Saputo Inc.,43.64,
+2026-12-29,Sell,CTC-A,Canadian Tire Corporation Limited,,
+2026-12-29,Sell,CLS,Celestica Inc.,329.43,
+2026-12-29,Buy,CCL-B,CCL Industries Inc.,104.24,
+2026-12-29,Buy,FNV,Franco-Nevada Corporation,364.8,

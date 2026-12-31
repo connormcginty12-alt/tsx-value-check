@@ -1,11 +1,11 @@
 ticker,company,since,entry_price,close,return_pct,value,weight_pct,rank_today,status
-TECK-B,Teck Resources Limited,2026-12-14,73.34,70.15,-4.36,,,1,Hold
-WCN,Waste Connections Inc.,2026-12-07,256.87,253.37,-1.36,,,2,Hold
-FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,2991.34,10.55,,,4,Hold
-CNR,Canadian National Railway Company,2026-12-07,180.95,178.96,-0.59,,,3,Hold
-MG,Magna International Inc.,2026-12-21,86.8,88.39,1.83,,,5,Hold
-CCL-B,CCL Industries Inc.,2026-12-29,104.24,104.24,0.0,,,9,Hold
-SAP,Saputo Inc.,2026-12-21,43.64,43.82,0.41,,,7,Hold
-CP,Canadian Pacific Kansas City Limited,2026-12-14,128.98,134.5,4.28,,,8,Hold
-FNV,Franco-Nevada Corporation,2026-12-29,364.8,364.8,0.0,,,6,Hold
-FM,First Quantum Minerals Ltd.,2026-10-26,34.26,27.54,-19.61,,,10,Hold
+TECK-B,Teck Resources Limited,2026-12-14,73.34,69.68,-5.0,,,1,Hold
+WCN,Waste Connections Inc.,2026-12-07,256.87,250.95,-2.3,,,3,Hold
+FFH,Fairfax Financial Holdings Limited,2026-11-09,2705.83,3020.36,11.62,,,7,Hold
+CNR,Canadian National Railway Company,2026-12-07,180.95,178.59,-0.79,,,6,Hold
+MG,Magna International Inc.,2026-12-21,86.8,87.8,1.15,,,11,Would sell
+CCL-B,CCL Industries Inc.,2026-12-29,104.24,104.11,-0.12,,,10,Hold
+SAP,Saputo Inc.,2026-12-21,43.64,43.74,0.23,,,9,Hold
+CP,Canadian Pacific Kansas City Limited,2026-12-14,128.98,133.69,3.65,,,8,Hold
+FNV,Franco-Nevada Corporation,2026-12-29,364.8,362.1,-0.74,,,4,Hold
+FM,First Quantum Minerals Ltd.,2026-10-26,34.26,26.99,-21.22,,,5,Hold

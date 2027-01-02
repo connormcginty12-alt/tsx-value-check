@@ -1,12 +1,12 @@
 action,ticker,company,rank_today,score,rating
-Buy,CTC-A,Canadian Tire Corporation Limited,2,0.855,Underpriced
-Sell,FM,First Quantum Minerals Ltd.,13,0.278,Underpriced
-Hold,TECK-B,Teck Resources Limited,1,1.032,Underpriced
-Hold,FNV,Franco-Nevada Corporation,3,0.546,Underpriced
-Hold,CNR,Canadian National Railway Company,4,0.538,Underpriced
-Hold,FFH,Fairfax Financial Holdings Limited,5,0.528,Underpriced
-Hold,WCN,Waste Connections Inc.,6,0.502,Underpriced
-Hold,CP,Canadian Pacific Kansas City Limited,7,0.412,Underpriced
-Hold,MG,Magna International Inc.,8,0.382,Underpriced
-Hold,CCL-B,CCL Industries Inc.,9,0.352,Underpriced
-Hold,SAP,Saputo Inc.,10,0.339,Underpriced
+Buy,CTC-A,Canadian Tire Corporation Limited,2,0.856,Underpriced
+Sell,FM,First Quantum Minerals Ltd.,13,0.28,Underpriced
+Hold,TECK-B,Teck Resources Limited,1,1.033,Underpriced
+Hold,FNV,Franco-Nevada Corporation,3,0.548,Underpriced
+Hold,CNR,Canadian National Railway Company,4,0.54,Underpriced
+Hold,FFH,Fairfax Financial Holdings Limited,5,0.53,Underpriced
+Hold,WCN,Waste Connections Inc.,6,0.504,Underpriced
+Hold,CP,Canadian Pacific Kansas City Limited,7,0.407,Underpriced
+Hold,MG,Magna International Inc.,8,0.383,Underpriced
+Hold,CCL-B,CCL Industries Inc.,9,0.354,Underpriced
+Hold,SAP,Saputo Inc.,10,0.341,Underpriced

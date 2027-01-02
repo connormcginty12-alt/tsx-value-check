@@ -5474,12 +5474,12 @@ as_of,ticker,score,rating,close,forecast_1w
 2026-12-31,CTC-A,0.82,Underpriced,212.71,213.13
 2026-12-31,GMIN,0.74,Underpriced,43.3,43.55
 2026-12-31,FNV,0.54,Underpriced,364.83,366.23
+2026-12-31,FFH,0.52,Underpriced,2996.39,3001.09
 2026-12-31,CNR,0.52,Underpriced,176.27,176.58
-2026-12-31,FFH,0.52,Underpriced,2996.39,3001.06
 2026-12-31,WCN,0.48,Underpriced,250.62,250.87
-2026-12-31,ALA,0.45,Underpriced,58.34,58.37
+2026-12-31,ALA,0.46,Underpriced,58.34,58.37
 2026-12-31,IMG,0.4,Underpriced,23.58,23.71
-2026-12-31,CP,0.4,Underpriced,132.09,132.3
+2026-12-31,CP,0.39,Underpriced,132.09,132.3
 2026-12-31,MG,0.36,Underpriced,87.21,87.43
 2026-12-31,TIH,0.35,Underpriced,188.35,188.7
 2026-12-31,CCL-B,0.35,Underpriced,102.74,102.86
@@ -5487,7 +5487,7 @@ as_of,ticker,score,rating,close,forecast_1w
 2026-12-31,HUT,0.33,Underpriced,75.02,75.4
 2026-12-31,SAP,0.32,Underpriced,43.22,43.24
 2026-12-31,BTO,0.3,Underpriced,6.85,6.88
-2026-12-31,CLS,0.28,Underpriced,324.63,325.86
+2026-12-31,CLS,0.29,Underpriced,324.63,325.86
 2026-12-31,FM,0.28,Underpriced,29.33,29.46
 2026-12-31,IGM,0.28,Fairly priced,85.32,85.5
 2026-12-31,BMO,0.26,Fairly priced,211.54,211.94
@@ -5495,58 +5495,58 @@ as_of,ticker,score,rating,close,forecast_1w
 2026-12-31,GFL,0.23,Fairly priced,56.03,56.08
 2026-12-31,FSV,0.22,Fairly priced,220.17,220.53
 2026-12-31,IMO,0.18,Fairly priced,173.36,173.47
-2026-12-31,RBA,0.14,Fairly priced,129.66,129.81
 2026-12-31,WN,0.14,Fairly priced,117.58,117.62
-2026-12-31,IFC,0.13,Fairly priced,286.78,286.94
+2026-12-31,RBA,0.14,Fairly priced,129.66,129.81
+2026-12-31,IFC,0.13,Fairly priced,286.78,286.95
 2026-12-31,X,0.13,Fairly priced,64.8,64.85
 2026-12-31,DPM,0.12,Fairly priced,43.28,43.46
-2026-12-31,CNQ,0.09,Fairly priced,67.42,67.42
+2026-12-31,CNQ,0.1,Fairly priced,67.42,67.42
 2026-12-31,TRI,0.09,Fairly priced,146.2,146.27
 2026-12-31,GWO,0.09,Fairly priced,93.45,93.52
 2026-12-31,MFC,0.09,Fairly priced,58.24,58.32
 2026-12-31,BCE,0.08,Fairly priced,29.71,29.71
-2026-12-31,CSU,0.06,Fairly priced,2764.28,2766.4
 2026-12-31,FTS,0.06,Fairly priced,83.88,83.88
+2026-12-31,CSU,0.06,Fairly priced,2764.28,2766.39
 2026-12-31,SSRM,0.06,Fairly priced,33.56,33.73
-2026-12-31,CM,0.05,Fairly priced,148.4,148.62
-2026-12-31,AEM,0.05,Fairly priced,239.85,240.81
+2026-12-31,CM,0.06,Fairly priced,148.4,148.62
+2026-12-31,AEM,0.06,Fairly priced,239.85,240.81
 2026-12-31,WPM,0.05,Fairly priced,194.36,195.2
-2026-12-31,DSV,0.04,Fairly priced,9.42,9.47
 2026-12-31,HBM,0.04,Fairly priced,29.6,29.74
-2026-12-31,PPL,0.03,Fairly priced,75.53,75.54
+2026-12-31,DSV,0.04,Fairly priced,9.42,9.47
+2026-12-31,PPL,0.04,Fairly priced,75.53,75.54
 2026-12-31,L,0.03,Fairly priced,70.6,70.6
 2026-12-31,BNS,0.02,Fairly priced,115.08,115.23
-2026-12-31,AG,0.01,Fairly priced,15.7,15.79
-2026-12-31,BAM,0.01,Fairly priced,73.3,73.42
+2026-12-31,AG,0.01,Fairly priced,15.7,15.78
 2026-12-31,IAG,0.01,Fairly priced,213.47,213.64
+2026-12-31,BAM,0.01,Fairly priced,73.3,73.42
 2026-12-31,STN,0.01,Fairly priced,130.9,131.04
 2026-12-31,DOL,-0.0,Fairly priced,220.1,220.26
 2026-12-31,EMP-A,-0.01,Fairly priced,44.18,44.19
 2026-12-31,CAE,-0.02,Fairly priced,42.39,42.44
 2026-12-31,FTT,-0.02,Fairly priced,84.05,84.23
 2026-12-31,RY,-0.03,Fairly priced,259.7,259.98
-2026-12-31,POW,-0.03,Fairly priced,94.97,95.05
 2026-12-31,TD,-0.04,Fairly priced,156.79,156.97
-2026-12-31,SU,-0.05,Fairly priced,99.62,99.6
+2026-12-31,SU,-0.04,Fairly priced,99.62,99.6
 2026-12-31,NA,-0.05,Fairly priced,205.6,205.84
+2026-12-31,POW,-0.05,Fairly priced,94.97,95.05
 2026-12-31,CU,-0.06,Fairly priced,55.08,55.06
-2026-12-31,CHP-UN,-0.07,Fairly priced,15.9,15.91
 2026-12-31,BBD-B,-0.07,Fairly priced,343.39,344.24
-2026-12-31,OTEX,-0.07,Fairly priced,31.61,31.64
 2026-12-31,DSG,-0.07,Fairly priced,128.05,128.09
-2026-12-31,NTR,-0.07,Fairly priced,95.26,95.29
-2026-12-31,CGG,-0.08,Fairly priced,28.18,28.28
+2026-12-31,OTEX,-0.07,Fairly priced,31.61,31.64
+2026-12-31,CGG,-0.07,Fairly priced,28.18,28.28
+2026-12-31,CHP-UN,-0.08,Fairly priced,15.9,15.91
 2026-12-31,LUG,-0.09,Fairly priced,96.99,97.37
 2026-12-31,ATD,-0.09,Fairly priced,88.5,88.54
-2026-12-31,ABX,-0.1,Fairly priced,50.43,50.61
+2026-12-31,ABX,-0.09,Fairly priced,50.43,50.61
+2026-12-31,NTR,-0.1,Fairly priced,95.26,95.29
 2026-12-31,ELD,-0.1,Fairly priced,39.34,39.5
-2026-12-31,TRP,-0.11,Fairly priced,97.48,97.48
 2026-12-31,EQX,-0.11,Fairly priced,12.85,12.91
-2026-12-31,KEY,-0.15,Fairly priced,57.31,57.29
-2026-12-31,EMA,-0.15,Fairly priced,73.39,73.36
+2026-12-31,TRP,-0.13,Fairly priced,97.48,97.48
+2026-12-31,KEY,-0.14,Fairly priced,57.31,57.29
+2026-12-31,EMA,-0.14,Fairly priced,73.39,73.36
 2026-12-31,K,-0.15,Fairly priced,25.94,26.04
 2026-12-31,ATRL,-0.21,Fairly priced,95.65,95.79
-2026-12-31,MRU,-0.27,Fairly priced,94.25,94.21
+2026-12-31,MRU,-0.26,Fairly priced,94.25,94.21
 2026-12-31,SLF,-0.27,Fairly priced,98.55,98.58
 2026-12-31,GIB-A,-0.27,Fairly priced,124.2,124.19
 2026-12-31,H,-0.3,Overpriced,57.59,57.55
@@ -5554,13 +5554,13 @@ as_of,ticker,score,rating,close,forecast_1w
 2026-12-31,PAAS,-0.32,Overpriced,47.29,47.47
 2026-12-31,QSR,-0.32,Overpriced,115.25,115.24
 2026-12-31,BN,-0.36,Overpriced,60.0,60.07
-2026-12-31,WCP,-0.36,Overpriced,16.48,16.47
-2026-12-31,SOBO,-0.39,Overpriced,52.18,52.15
+2026-12-31,WCP,-0.37,Overpriced,16.48,16.47
 2026-12-31,T,-0.41,Overpriced,14.52,14.51
 2026-12-31,AGI,-0.41,Overpriced,39.0,39.13
 2026-12-31,TOI,-0.42,Overpriced,87.21,87.15
+2026-12-31,SOBO,-0.43,Overpriced,52.18,52.15
 2026-12-31,ENB,-0.44,Overpriced,70.3,70.26
-2026-12-31,RCI-B,-0.52,Overpriced,56.04,56.0
+2026-12-31,RCI-B,-0.51,Overpriced,56.04,56.0
 2026-12-31,CCO,-0.6,Overpriced,95.35,95.57
 2026-12-31,CPX,-0.66,Overpriced,82.11,82.11
 2026-12-31,CS,-0.67,Overpriced,9.8,9.83
@@ -5568,5 +5568,5 @@ as_of,ticker,score,rating,close,forecast_1w
 2026-12-31,TOU,-0.8,Overpriced,63.25,63.14
 2026-12-31,WSP,-0.85,Overpriced,205.08,205.08
 2026-12-31,IVN,-1.03,Overpriced,6.3,6.31
-2026-12-31,TFII,-1.05,Overpriced,133.12,133.14
+2026-12-31,TFII,-1.06,Overpriced,133.12,133.14
 2026-12-31,GIL,-1.08,Overpriced,48.04,48.04
